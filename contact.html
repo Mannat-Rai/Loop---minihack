@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Loop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <div class="logo">Loop</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1>Get In Touch</h1>
+    <p>Register your interest or send us a message.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <form class="form-wrapper" action="#" method="post">
+
+      <div class="form-group">
+        <label for="fullname">Full Name *</label>
+        <input type="text" id="fullname" name="fullname" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Enter a valid 10-digit number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="joindate">Preferred Start Date *</label>
+        <input type="date" id="joindate" name="joindate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="plan">Interested Plan *</label>
+        <select id="plan" name="plan" required>
+          <option value="" disabled selected>-- Select a plan --</option>
+          <option value="free">Free</option>
+          <option value="plus">Plus</option>
+          <option value="pro">Pro</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Preferred Contact Method *</label>
+        <div class="inline-options">
+          <label><input type="radio" name="contact-method" value="email" required> Email</label>
+          <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+          <label><input type="radio" name="contact-method" value="whatsapp"> WhatsApp</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>What Are You Interested In?</label>
+        <div class="inline-options">
+          <label><input type="checkbox" name="interest" value="demo"> Product Demo</label>
+          <label><input type="checkbox" name="interest" value="pricing"> Pricing Details</label>
+          <label><input type="checkbox" name="interest" value="newsletter"> Newsletter</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" maxlength="500"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Submit</button>
+        <button type="reset" class="btn btn-outline">Reset</button>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><strong>Loop</strong></p>
+    <p class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </p>
+    <p class="footer-meta">&copy; 2026 Loop</p>
+  </div>
+</footer>
+
+</body>
+</html>
